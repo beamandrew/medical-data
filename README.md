@@ -570,6 +570,12 @@ Instructions for getting PubMed articles: https://www.ncbi.nlm.nih.gov/research/
 
 For articles in PubMed Central, instructions for getting the whole articles: https://www.ncbi.nlm.nih.gov/research/bionlp/APIs/BioC-PMC/
 
+__PubMed Biomedical Literature MCP Server__
+
+Free zero-key Model Context Protocol server for searching PubMed abstracts, citations, and MeSH metadata directly from AI assistants.
+
+Link https://mcpstamp.com/free-servers/pubmed-biomedical-literature-mcp/
+
 __EBM NLP__
 
 Collection of pubmed abstracts from randomized control trials (RCTs). Annotation of Population, Intervention, and Outcomes (PICO elements) are available.
